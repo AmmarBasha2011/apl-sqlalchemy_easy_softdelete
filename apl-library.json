@@ -1,0 +1,20 @@
+{
+  "name": "sqlalchemy_easy_softdelete",
+  "package": "sqlalchemy-easy-softdelete",
+  "version": "1.0.0",
+  "title": "مكتبة sqlalchemy_easy_softdelete — مكتبة sqlalchemy_easy_softdelete للغة APL للغة APL",
+  "description": "مكتبة sqlalchemy_easy_softdelete للغة APL. كلمات عربية للغة APL تلف حزمة sqlalchemy_easy_softdelete.",
+  "entry": "sqlalchemy_easy_softdelete_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "sqlalchemy-easy-softdelete"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "sqlalchemy_easy_softdelete"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-sqlalchemy_easy_softdelete"
+}
